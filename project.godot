@@ -1,0 +1,15 @@
+config_version=5
+
+[application]
+
+config/name="Turn-Based RPG Combat & Status Effects Starter"
+config/description="Standalone MIT Godot 4.6 starter for speed-ordered turn-based RPG combat, HP/AP bars, timed status effects (Ward/Burn/Haste), and live combat log."
+run/main_scene="res://scenes/TurnCombatDemo.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.png"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
